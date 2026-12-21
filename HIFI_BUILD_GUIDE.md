@@ -179,6 +179,14 @@ For a coding-specific imatrix file, use this ratio:
 python3 ./tools/create_mixed_imatrix_dataset.py --wikitext wikitext.txt --code codeparrot.txt --math mathqa.txt --output mixed-imatrix-generic-dataset.txt --ratio 20,65,15
 ```
 
+## Create a mmproj file
+
+Run this command to get vision support (if the model supports it)
+
+```bash
+python3 convert_hf_to_gguf.py Qwen3-32B --mmproj --outtype f16
+```
+
 ### Create a quantised model
 
 **Windows**:
